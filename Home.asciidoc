@@ -1,0 +1,4 @@
+Welcome to the Slope-aspect-mesh-map wiki!
+# Slope-aspect-mesh-map
+Texture-mark all polygons of a mesh with colors denoting slope and aspect of each polygon.
+Map slope-aspect data to the polygons of a given mesh. Default to red as north, but allow user to choose north color or choose from a set of defaults. Choose saturation range for slope, or allow the function to choose from max saturation at the lowest slope in the mesh and min saturation at the greatest. Choose the number of gradations for both slope and aspect.
